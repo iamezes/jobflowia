@@ -1,0 +1,5 @@
+{
+  "name": "JobFlow AI 2",
+  "description": "An intelligent platform that analyzes your CV, finds relevant job offers using Google Search, and generates tailored cover letters.",
+  "requestFramePermissions": []
+}
